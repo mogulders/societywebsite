@@ -7,7 +7,6 @@ export const menuCategories = [
   { id: 'spikedSodas', label: 'Spiked Sodas', note: 'All spiked sodas $10.00' },
   { id: 'cannedBeer',  label: 'Beer',         note: null },
   { id: 'wine',        label: 'Wine',         note: null },
-  { id: 'refreshers',  label: 'Refreshers',   note: 'Standard sodas include free refills' },
   { id: 'lateNight',   label: 'Late Night',   note: 'Available 10:00 PM – 12:00 AM · All sandwiches come with kettle chips (cooked offsite in peanut oil)' },
 ]
 
@@ -457,29 +456,6 @@ export const menuData = {
     { name: 'Intercept Chardonnay',         price: '$12',  description: 'White — Santa Lucia Highlands. Bottle $45.', image: null, allergens: [] },
     { name: 'Intercept Pinot Noir',         price: '$12',  description: 'Red — Santa Lucia Highlands. Bottle $45.', image: null, allergens: [] },
     { name: 'Intercept Cabernet Sauvignon', price: '$12',  description: 'Red — dense, authentic. Bottle $45.', image: null, allergens: [] },
-  ],
-
-  // ─── REFRESHERS ─────────────────────────────────────────────────────────────
-  // Standard sodas include free refills
-  refreshers: [
-    { name: 'Coca-Cola',               price: '$3',    description: 'Standard — free refills', image: null, allergens: [] },
-    { name: 'Diet Coke',               price: '$3',    description: 'Standard — free refills', image: null, allergens: [] },
-    { name: 'Sprite',                  price: '$3',    description: 'Standard — free refills', image: null, allergens: [] },
-    { name: 'Ginger Ale',              price: '$3',    description: 'Standard — free refills', image: null, allergens: [] },
-    { name: 'Pink Lemonade',           price: '$3',    description: 'Standard — free refills', image: null, allergens: [] },
-    { name: 'Sweet Tea',               price: '$3',    description: 'Standard — free refills', image: null, allergens: [] },
-    { name: 'Unsweet Tea',             price: '$3',    description: 'Standard — free refills', image: null, allergens: [] },
-    { name: 'Cranberry Juice',         price: '$3',    description: 'Standard — free refills', image: null, allergens: [] },
-    { name: 'Mexican Coke',            price: '$3.50', description: 'Premium', image: null, allergens: [] },
-    { name: 'Mexican Sprite',          price: '$3.50', description: 'Premium', image: null, allergens: [] },
-    { name: 'Orange Fanta',            price: '$3.50', description: 'Premium', image: null, allergens: [] },
-    { name: 'Topo Chico',              price: '$3.50', description: 'Premium sparkling water', image: null, allergens: [] },
-    { name: 'Jarritos Grapefruit',     price: '$3.50', description: 'Premium', image: null, allergens: [] },
-    { name: 'Liquid Death Still',      price: '$3.50', description: 'Premium water', image: null, allergens: [] },
-    { name: 'Mundet Apple Soda',       price: '$3.50', description: 'Premium', image: null, allergens: [] },
-    { name: 'Liquid Death Cherry',     price: '$3.50', description: 'Premium', image: null, allergens: [] },
-    { name: 'Liquid Death Lime',       price: '$3.50', description: 'Premium', image: null, allergens: [] },
-    { name: 'Red Bull',                price: '$4',    description: 'Premium energy', image: null, allergens: [] },
   ],
 
   // ─── LATE NIGHT ─────────────────────────────────────────────────────────────
