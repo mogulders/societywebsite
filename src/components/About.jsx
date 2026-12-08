@@ -51,6 +51,9 @@ export default function About() {
               <p>
                 Whether you're grabbing lunch between meetings, lingering over an evening bite, or slipping in for a late-night drink — Society invites you to stay awhile.
               </p>
+              <p>
+                And if a sandwich isn't what you're after, our ramen noodle bowls bring the same bold, creative spirit to a steaming, soul-warming bowl — with rich broths, fresh toppings, and flavors you won't find anywhere else on the block.
+              </p>
             </div>
 
             <div className="mt-10 flex flex-wrap gap-3">
@@ -59,6 +62,9 @@ export default function About() {
               </span>
               <span className="bg-society-gold/10 border border-society-gold/30 text-society-gold font-display uppercase tracking-widest text-xs px-4 py-2 rounded-full">
                 Cocktail Bar
+              </span>
+              <span className="bg-white/5 border border-white/20 text-white/70 font-display uppercase tracking-widest text-xs px-4 py-2 rounded-full">
+                Ramen Noodles
               </span>
               <span className="bg-white/5 border border-white/20 text-white/70 font-display uppercase tracking-widest text-xs px-4 py-2 rounded-full">
                 Live Music
