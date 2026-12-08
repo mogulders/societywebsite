@@ -16,7 +16,7 @@ export default function MenuCard({ item, onItemClick }) {
           />
         ) : (
           <div className="w-full h-full bg-white/[0.03] flex items-center justify-center border-b border-white/10">
-            <img src="/logo.png" alt="" aria-hidden="true" className="w-10 h-10 rounded-full opacity-10" />
+            <img src="/logo.png" alt="" aria-hidden="true" className="w-20 h-20 rounded-full opacity-25" />
           </div>
         )}
       </div>
