@@ -90,7 +90,7 @@ export default function ItemDetailModal({ item, onClose }) {
         </button>
 
         {/* Photo/video — flex-shrink-0 so it never collapses; max-h caps it on short viewports */}
-        <div className="flex-shrink-0 max-h-[40vh] overflow-hidden">
+        <div className="flex-shrink-0 h-56 max-h-[40vh] overflow-hidden">
           {item.video ? (
             <video
               src={item.video}
