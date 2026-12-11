@@ -5,7 +5,7 @@ export default function About() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
 
           {/* Visual side */}
-          <div className="flex flex-col items-center lg:items-start gap-6 order-2 lg:order-1">
+          <div className="flex flex-col items-center lg:items-start gap-6 order-2 lg:order-1 lg:justify-between">
             <div className="relative">
               {/* Gold ring glow */}
               <div className="absolute inset-0 rounded-full bg-society-gold/10 blur-3xl scale-125" />
@@ -30,6 +30,10 @@ export default function About() {
                 <p className="text-white/50 text-xs uppercase tracking-widest font-body">Downtown</p>
               </div>
             </div>
+
+            {/* Howie — fills dead space below stats in this column */}
+            <img src="/images/art/art-howie.svg" alt="" aria-hidden="true"
+              className="hidden lg:block w-64 xl:w-72 mt-2 pointer-events-none select-none" />
           </div>
 
           {/* Text side */}

@@ -9,8 +9,14 @@ export default function Hero() {
       {/* Subtle texture overlay */}
       <div className="absolute inset-0 opacity-[0.04] hero-texture" />
 
-      {/* Content */}
-      <div className="relative z-10 flex flex-col items-center text-center px-4 sm:px-6 max-w-4xl mx-auto pt-20">
+      {/* Content — wide screens use a 3-col grid so Sammy occupies the right dead zone */}
+      <div className="relative z-10 w-full max-w-7xl mx-auto pt-20 px-4 sm:px-6 flex items-end justify-center lg:grid lg:grid-cols-[1fr_auto_1fr]">
+
+        {/* Left dead zone — empty on desktop */}
+        <div className="hidden lg:block" />
+
+        {/* Center content */}
+        <div className="flex flex-col items-center text-center">
         {/* Logo */}
         <div className="mb-8 relative">
           <div className="absolute inset-0 rounded-full bg-society-gold/20 blur-2xl scale-150" />
@@ -46,9 +52,17 @@ export default function Hero() {
         </div>
 
         {/* Hours quick-hit */}
-        <p className="mt-10 text-white/40 text-sm font-body">
+        <p className="mt-10 mb-10 text-white/40 text-sm font-body">
           Open Daily &nbsp;&bull;&nbsp; 11:00 AM – 2:00 AM
         </p>
+        </div>
+
+        {/* Right dead zone — Sammy Cowboy sits here on desktop */}
+        <div className="hidden lg:flex items-end justify-end">
+          <img src="/images/art/art-sammy-cowboy.svg" alt="" aria-hidden="true"
+            className="w-64 xl:w-80 pointer-events-none select-none" />
+        </div>
+
       </div>
     </section>
   )

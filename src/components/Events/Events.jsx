@@ -19,11 +19,16 @@ export default function Events() {
           </p>
         </div>
 
-        {/* Event Cards */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          {events.map(event => (
-            <EventCard key={event.id} event={event} />
-          ))}
+        {/* Event Cards + Ripper side column on xl screens */}
+        <div className="flex gap-6 items-start">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 flex-1">
+            {events.map(event => (
+              <EventCard key={event.id} event={event} />
+            ))}
+          </div>
+          {/* Ripper — dead space to the right of cards on xl+ */}
+          <img src="/images/art/art-ripper.svg" alt="" aria-hidden="true"
+            className="hidden xl:block w-56 flex-shrink-0 self-center pointer-events-none select-none" />
         </div>
 
         {/* Instagram CTA */}

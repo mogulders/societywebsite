@@ -105,6 +105,10 @@ export default function HoursLocation() {
                   Get Directions
                 </a>
               </div>
+
+              {/* Howie2 — fills dead space below contact, left of map */}
+              <img src="/images/art/art-howie2.svg" alt="" aria-hidden="true"
+                className="hidden lg:block w-56 xl:w-64 mt-6 pointer-events-none select-none" />
             </div>
           </div>
 
