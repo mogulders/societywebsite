@@ -9,6 +9,14 @@ export default function Hero() {
       {/* Subtle texture overlay */}
       <div className="absolute inset-0 opacity-[0.04] hero-texture" />
 
+      {/* Tattoo art — Sammy Cowboy bottom-right */}
+      <img src="/images/art/art-sammy-cowboy.svg" alt="" aria-hidden="true"
+        className="absolute -bottom-6 -right-10 w-72 md:w-96 opacity-25 -rotate-6 pointer-events-none select-none" />
+
+      {/* Tattoo art — Cards top-left */}
+      <img src="/images/art/art-cards.svg" alt="" aria-hidden="true"
+        className="absolute top-24 -left-4 w-24 md:w-32 opacity-25 rotate-12 pointer-events-none select-none hidden sm:block" />
+
       {/* Content */}
       <div className="relative z-10 flex flex-col items-center text-center px-4 sm:px-6 max-w-4xl mx-auto pt-20">
         {/* Logo */}

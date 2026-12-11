@@ -23,7 +23,19 @@ function FacebookIcon() {
 
 export default function Footer() {
   return (
-    <footer className="bg-society-black border-t border-white/10">
+    <footer className="relative bg-society-black border-t border-white/10 overflow-hidden">
+
+      {/* Tattoo art — Society Orioles Lettering top center */}
+      <img src="/images/art/art-orioles-lettering.svg" alt="" aria-hidden="true"
+        className="absolute top-0 left-1/2 -translate-x-1/2 w-72 md:w-96 opacity-15 pointer-events-none select-none" />
+
+      {/* Tattoo art — Society logo watermark left */}
+      <img src="/images/art/art-society-logo.svg" alt="" aria-hidden="true"
+        className="absolute -bottom-4 -left-10 w-56 md:w-72 opacity-15 -rotate-6 pointer-events-none select-none" />
+
+      {/* Tattoo art — Howie2 bottom-right */}
+      <img src="/images/art/art-howie2.svg" alt="" aria-hidden="true"
+        className="absolute bottom-0 -right-6 w-40 md:w-52 opacity-20 rotate-6 pointer-events-none select-none" />
 
       {/* Main footer */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 pb-6">

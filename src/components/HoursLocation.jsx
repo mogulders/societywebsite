@@ -12,7 +12,16 @@ export default function HoursLocation() {
   const today = new Date().toLocaleDateString('en-US', { weekday: 'long' })
 
   return (
-    <section id="hours" className="py-20 md:py-28 bg-[#1f1f1f] scroll-mt-16">
+    <section id="hours" className="relative py-20 md:py-28 bg-[#1f1f1f] scroll-mt-16 overflow-hidden">
+
+      {/* Tattoo art — Support Your Dealer bottom-right */}
+      <img src="/images/art/art-support-dealer.svg" alt="" aria-hidden="true"
+        className="absolute -bottom-6 -right-12 w-72 md:w-96 opacity-20 rotate-6 pointer-events-none select-none" />
+
+      {/* Tattoo art — Marlboro badge top-left */}
+      <img src="/images/art/art-marlboro.svg" alt="" aria-hidden="true"
+        className="absolute -top-8 -left-8 w-40 md:w-52 opacity-25 -rotate-12 pointer-events-none select-none" />
+
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
         {/* Header */}

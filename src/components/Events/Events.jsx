@@ -5,8 +5,16 @@ export default function Events() {
   return (
     <section
       id="events"
-      className="py-20 md:py-28 scroll-mt-16 events-bg"
+      className="relative py-20 md:py-28 scroll-mt-16 events-bg overflow-hidden"
     >
+      {/* Tattoo art — Win Team wide banner watermark */}
+      <img src="/images/art/art-win-team.svg" alt="" aria-hidden="true"
+        className="absolute bottom-0 left-1/2 -translate-x-1/2 w-full max-w-3xl opacity-15 pointer-events-none select-none" />
+
+      {/* Tattoo art — Ripper right side */}
+      <img src="/images/art/art-ripper.svg" alt="" aria-hidden="true"
+        className="absolute -right-12 top-10 w-52 md:w-64 opacity-25 rotate-3 pointer-events-none select-none" />
+
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
         {/* Header */}

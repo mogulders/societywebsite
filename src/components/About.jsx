@@ -1,6 +1,15 @@
 export default function About() {
   return (
-    <section id="about" className="py-20 md:py-28 bg-[#1f1f1f] scroll-mt-16">
+    <section id="about" className="relative py-20 md:py-28 bg-[#1f1f1f] scroll-mt-16 overflow-hidden">
+
+      {/* Tattoo art — Howie large background watermark */}
+      <img src="/images/art/art-howie.svg" alt="" aria-hidden="true"
+        className="absolute -right-16 top-1/2 -translate-y-1/2 w-80 md:w-[28rem] opacity-20 pointer-events-none select-none" />
+
+      {/* Tattoo art — Rope Lettering bottom-left accent */}
+      <img src="/images/art/art-rope-lettering.svg" alt="" aria-hidden="true"
+        className="absolute -bottom-10 -left-10 w-52 opacity-25 -rotate-12 pointer-events-none select-none" />
+
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
 

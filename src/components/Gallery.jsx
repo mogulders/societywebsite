@@ -31,7 +31,16 @@ export default function Gallery() {
   }
 
   return (
-    <section id="gallery" className="py-20 md:py-28 bg-[#1a1a1a] scroll-mt-16">
+    <section id="gallery" className="relative py-20 md:py-28 bg-[#1a1a1a] scroll-mt-16 overflow-hidden">
+
+      {/* Tattoo art — Orioles Badge top-right */}
+      <img src="/images/art/art-orioles-badge.svg" alt="" aria-hidden="true"
+        className="absolute -top-6 -right-10 w-44 md:w-56 opacity-25 rotate-6 pointer-events-none select-none" />
+
+      {/* Tattoo art — Howie2 bottom-left */}
+      <img src="/images/art/art-howie2.svg" alt="" aria-hidden="true"
+        className="absolute -bottom-8 -left-8 w-48 md:w-64 opacity-25 -rotate-6 pointer-events-none select-none" />
+
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
         {/* Header */}
