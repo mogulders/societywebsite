@@ -2,6 +2,7 @@ import SpotOnLandingModal     from './components/SpotOnLandingModal'
 import Navbar                 from './components/Navbar'
 import Hero              from './components/Hero'
 import About             from './components/About'
+import FlashSheet        from './components/FlashSheet'
 import Menu              from './components/Menu/Menu'
 import Events            from './components/Events/Events'
 import Gallery           from './components/Gallery'
@@ -18,6 +19,7 @@ export default function App() {
         <Menu />
         <Events />
         <Gallery />
+        <FlashSheet />
         <HoursLocation />
       </main>
       <Footer />
