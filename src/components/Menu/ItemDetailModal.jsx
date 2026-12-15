@@ -119,12 +119,11 @@ export default function ItemDetailModal({ item, onClose }) {
 
         {/* Content — scrolls when viewport is short */}
         <div className="flex-1 overflow-y-auto min-h-0 p-6 space-y-4">
-          {/* Name + Price */}
+          {/* Name */}
           <div>
             <h2 id="item-modal-title" className="font-display uppercase text-white text-3xl leading-tight">
               {item.name}
             </h2>
-            <p className="font-display text-society-gold text-xl mt-1">{item.price}</p>
           </div>
 
           {/* Description */}

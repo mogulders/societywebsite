@@ -18,7 +18,6 @@ export const menuData = {
   sandwiches: [
     {
       name: 'Southern Weather',
-      price: '$13.45',
       description: 'Fried chicken, hot honey, pickles, jalapeño, house made pimento cheese.',
       imageSource: 'professional',
       image: '/images/food/food-crispy-bird.jpg',
@@ -27,7 +26,6 @@ export const menuData = {
     },
     {
       name: 'The Animal',
-      price: '$13.45',
       description: 'Double smash beef patties, american cheese, onions, pickles, signature cheese sauce, and our house-made werewolf sauce.',
       imageSource: 'professional',
       image: '/images/food/food-society-og.jpg',
@@ -35,7 +33,6 @@ export const menuData = {
     },
     {
       name: 'Chicken Bacon Ranch',
-      price: '$14.45',
       description: 'Grilled or fried chicken, signature cheese sauce, bacon, zesty ranch, lettuce, and tomato.',
       imageSource: 'professional',
       image: '/images/food/food-chicken-bacon-ranch.jpg',
@@ -43,7 +40,6 @@ export const menuData = {
     },
     {
       name: 'Pezzo Di Paradiso',
-      price: '$12.45',
       description: 'House cut pepperoni, genoa salami, bacon, arugula, banana peppers, ricotta, parmesan, and sambal mayo. Served on grilled focaccia.',
       imageSource: 'professional',
       image: '/images/food/food-pezzo-di-paradiso.jpg',
@@ -51,7 +47,6 @@ export const menuData = {
     },
     {
       name: 'The Wrigleyville',
-      price: '$15.95',
       description: 'Seasoned slow braised beef, vienna beef co. hot italian giardiniera, and au jus for dipping.',
       imageSource: 'professional',
       image: '/images/food/food-philly-mob.jpg',
@@ -59,14 +54,12 @@ export const menuData = {
     },
     {
       name: 'Caprese',
-      price: '$11.45',
       description: 'Fresh buffalo mozzarella, ricotta, pesto, tomato, and grilled focaccia. Add grilled chicken breast $4.00.',
       image: null,
       allergens: ['Gluten', 'Dairy'],
     },
     {
       name: 'Ménage À Hog',
-      price: '$12.45',
       description: 'Fresh tavern ham, roasted pork, bacon, signature cheese sauce, and sweet & savory.',
       imageSource: 'professional',
       image: '/images/food/food-menage-a-hog.jpg',
@@ -74,7 +67,6 @@ export const menuData = {
     },
     {
       name: 'Seoul Mate',
-      price: '$11.95',
       description: 'Fried chicken, korean bbq sauce, and tangy asian slaw.',
       imageSource: 'doordash',
       image: '/images/food/food-seoul-mate.jpg',
@@ -82,7 +74,6 @@ export const menuData = {
     },
     {
       name: 'Hot Ham \'N Chez',
-      price: '$11.45',
       description: "Shaved tavern ham, duke's mayo, and signature cheese sauce.",
       imageSource: 'professional',
       image: '/images/food/food-hot-ham-n-chez.jpg',
@@ -90,7 +81,6 @@ export const menuData = {
     },
     {
       name: 'Hot Chick',
-      price: '$10.95',
       description: 'Fried chicken, house made hot honey, and pickles.',
       imageSource: 'doordash',
       image: '/images/food/food-hot-chick.jpg',
@@ -98,7 +88,6 @@ export const menuData = {
     },
     {
       name: 'Havana',
-      price: '$15.95',
       description: 'Mojo pork, shaved tavern ham, sliced pickles, swiss cheese, and spicy mustard.',
       imageSource: 'professional',
       image: '/images/food/food-havana.jpg',
@@ -106,7 +95,6 @@ export const menuData = {
     },
     {
       name: 'Post Balone',
-      price: '$12.45',
       description: 'Fried bologna, fried egg, lettuce, tomato, American cheese, spicy mustard, and sriracha.',
       imageSource: 'professional',
       image: '/images/food/food-post-balone.jpg',
@@ -114,7 +102,6 @@ export const menuData = {
     },
     {
       name: 'The JBC',
-      price: '$10.95',
       description: "Smash beef patty bacon, American cheese, Duke's mayo, lettuce, tomato.",
       imageSource: 'professional',
       image: '/images/food/food-the-jbc.jpg',
@@ -122,7 +109,6 @@ export const menuData = {
     },
     {
       name: 'Chicken Cordon Bleu',
-      price: '$12.45',
       description: 'Fried chicken, seared shaved tavern ham, swiss cheese, spicy mustard, and signature cheese sauce.',
       imageSource: 'professional',
       image: '/images/food/food-chicken-cordon-bleu.jpg',
@@ -130,7 +116,6 @@ export const menuData = {
     },
     {
       name: 'Clifford The Big Red Hot Dog',
-      price: '$7.95',
       description: 'Jumbo all beef hot dog, bacon, fuego takis and signature cheese sauce.',
       imageSource: 'professional',
       image: '/images/food/food-clifford-hot-dog.jpg',
@@ -138,7 +123,6 @@ export const menuData = {
     },
     {
       name: 'Avocado Toast',
-      price: '$11.95',
       description: 'Avocado, ricotta, arugula, citrus dressing, sunny side up egg, bacon, and balsamic drizzle.',
       imageSource: 'professional',
       image: '/images/food/food-avocado-toast.jpg',
@@ -146,7 +130,6 @@ export const menuData = {
     },
     {
       name: 'Cheez Loufeez',
-      price: '$10.95',
       description: 'Society three cheese blend, grilled focaccia, served with a side of house made hot honey.',
       image: null,
       allergens: ['Gluten', 'Dairy'],
@@ -157,7 +140,6 @@ export const menuData = {
   appetizers: [
     {
       name: 'Huevos Rancheros Fries',
-      price: '$14.95',
       description: 'Crispy golden fries, seasoned beef, signature cheese sauce, spicy ranchero sauce, jalapeños, avocado, sunny side up egg.',
       imageSource: 'professional',
       image: '/images/food/food-huevos-rancheros-fries.jpg',
@@ -165,7 +147,6 @@ export const menuData = {
     },
     {
       name: 'Jerk Chicken Fries',
-      price: '$14.95',
       description: 'Crispy golden fries loaded with bold jerk sauce, creamy signature cheese sauce, grilled chicken, juicy grilled pineapple, and jalapeños.',
       imageSource: 'professional',
       image: '/images/food/food-jerk-chicken-fries.jpg',
@@ -173,7 +154,6 @@ export const menuData = {
     },
     {
       name: 'Bacon Cheese Fries',
-      price: '$13.95',
       description: 'Crispy golden fries, signature cheese sauce, crumbled crispy bacon.',
       imageSource: 'professional',
       image: '/images/food/food-bacon-cheese-fries.jpg',
@@ -181,7 +161,6 @@ export const menuData = {
     },
     {
       name: 'Philly Cheese Egg Rolls',
-      price: '$13.65',
       description: 'Shaved U.S. beef, melted American cheese, and sautéed peppers & onions. Served with our signature cheese sauce. Lovingly handrolled fresh daily — availability is limited for ultimate freshness.',
       imageSource: 'doordash',
       image: '/images/food/food-philly-cheese-eggrolls.jpg',
@@ -189,7 +168,6 @@ export const menuData = {
     },
     {
       name: 'Red Pepper Hummus',
-      price: '$11.95',
       description: 'Roasted red pepper hummus served with toasted pita chips.',
       imageSource: 'professional',
       image: '/images/food/food-red-pepper-hummus.jpg',
@@ -197,7 +175,6 @@ export const menuData = {
     },
     {
       name: 'Shrimp Ceviche',
-      price: '$14.95',
       description: 'Shrimp, leche de tigre, tomatoes, olive oil, avocado, sea salt, crushed black pepper, touch of dill, toasted pita chips.',
       imageSource: 'professional',
       image: '/images/food/food-shrimp-ceviche.jpg',
@@ -205,14 +182,12 @@ export const menuData = {
     },
     {
       name: 'Jalapeño Pimento Cheese',
-      price: '$12.95',
       description: 'Jalapeño pimento cheese with crispy bacon, toasted pita chips.',
       image: null,
       allergens: ['Gluten', 'Dairy'],
     },
     {
       name: 'Ricotta Focaccia',
-      price: '$12.95',
       description: 'Seasoned ricotta, hot honey, candied pecans, and grilled focaccia.',
       imageSource: 'doordash',
       image: '/images/food/food-ricotta-focaccia.jpg',
@@ -225,14 +200,12 @@ export const menuData = {
   noodles: [
     {
       name: "Maui's Power Bowl",
-      price: '$15.95',
       description: "A mighty mix of ramen noodles tossed in Maui's secret sauce, topped with shaved beef, grilled pineapple, sautéed peppers, and scrambled eggs. A bowl fit for a demigod!",
       image: null,
       allergens: ['Gluten', 'Eggs', 'Soy'],
     },
     {
       name: 'Orange County Bowl',
-      price: '$15.95',
       description: 'Ramen noodles and crispy fried chicken tossed in our signature Orange sauce with sautéed veggies and charmed orange wheels.',
       imageSource: 'professional',
       image: '/images/food/food-orange-county-bowl.jpg',
@@ -240,14 +213,12 @@ export const menuData = {
     },
     {
       name: 'Coconut Curry Ramen',
-      price: '$15.95',
       description: 'A coconut curry pork broth with ramen noodles, grilled chicken, chimichurri, fire roasted corn, lime, soft boiled egg, and fuego takis for a spicy kick.',
       image: null,
       allergens: ['Gluten', 'Eggs'],
     },
     {
       name: 'Fuego San Diego',
-      price: '$15.95',
       description: 'Savory tonkotsu broth with ramen noodles, seasoned beef, jalapeños, avocado, chimichurri, fire roasted corn, lime, soft boiled egg, and fuego takis for a spicy kick.',
       imageSource: 'doordash',
       image: '/images/food/food-fuego-san-diego.jpg',
@@ -255,14 +226,12 @@ export const menuData = {
     },
     {
       name: "Papa Legba's Voodoo Ramen",
-      price: '$16.95',
       description: 'Tonkotsu broth with ramen noodles, blackened shrimp, andouille sausage, soft boiled egg, sautéed peppers, fried okra, hot sauce, and a sprinkle of black magic.',
       image: null,
       allergens: ['Gluten', 'Shellfish', 'Eggs'],
     },
     {
       name: 'Hot Chick Ramen',
-      price: '$15.95',
       description: 'Tonkotsu broth with ramen noodles, crispy fried chicken tossed in our house made hot honey, sliced pickles, jalapeños, soft boiled egg, and crispy chili wonton strips.',
       imageSource: 'doordash',
       image: '/images/food/food-hot-chick-ramen.jpg',
@@ -270,7 +239,6 @@ export const menuData = {
     },
     {
       name: 'Chili Lime Shrimp',
-      price: '$16.95',
       description: 'Tonkotsu broth with ramen noodles, grilled shrimp, chili crunch, sautéed red and green peppers, soft boiled egg, and lime wedges.',
       imageSource: 'professional',
       image: '/images/food/food-chili-lime-shrimp.jpg',
@@ -282,14 +250,12 @@ export const menuData = {
   greens: [
     {
       name: 'Chicken Caesar Salad',
-      price: '$14.95',
       description: 'Grilled chicken, romaine, crunchy garlic croutons, shaved parmesan, and creamy caesar dressing.',
       image: null,
       allergens: ['Gluten', 'Dairy', 'Eggs', 'Fish'],
     },
     {
       name: 'Mandarin Chicken Salad',
-      price: '$15.95',
       description: 'Grilled chicken, fresh romaine, mandarin oranges, feta, candied raisins, candied pecans, wonton strips, and tangy asian dressing.',
       imageSource: 'professional',
       image: '/images/food/food-mandarin-chicken-salad.jpg',
@@ -297,7 +263,6 @@ export const menuData = {
     },
     {
       name: 'The Greek Salad',
-      price: '$14.45',
       description: 'Grilled chicken, fresh romaine, feta, kalamata olives, tomatoes, capers, cucumbers, onions, and greek dressing.',
       image: null,
       allergens: ['Dairy'],
@@ -309,63 +274,54 @@ export const menuData = {
   cocktails: [
     {
       name: 'Lady Luck',
-      price: '$12',
       description: 'If we had to make a G&T for Prince. American Gin, Pomegranate Tonic, Peychaud\'s Bitters and Club Soda.',
       image: null,
       allergens: [],
     },
     {
       name: 'Thunder Therapy',
-      price: '$12',
       description: 'Lemon and Vanilla sitting in a tree, K-I-S-S-I-N-G. Lemon Vodka, Licor 43, Pineapple, Passion Fruit, Angostura Bitters.',
       image: null,
       allergens: [],
     },
     {
       name: 'Spicy Boi',
-      price: '$12',
       description: 'Spicy margarita meets a devilishly handsome mule. Jalapeño Blanco Tequila, Cointreau, Fresh Lime, Sugar, and Crisp Ginger Beer.',
       image: null,
       allergens: [],
     },
     {
       name: 'Alley-Oop Punch',
-      price: '$15',
       description: 'Literally an adult juicy kool-aid. Jamaican Navy Rum, Oaxacan Rum, Lemon, Kool-Aid Simple Syrup and Club Soda.',
       image: null,
       allergens: [],
     },
     {
       name: 'The Made Man',
-      price: '$12',
       description: '90% Old Fashioned · 5% Umami · 5% Alpine Skiing. Old Grand-Dad Bonded Whiskey, Braulio Amaro, White Miso, Demerara and Angostura Bitters.',
       image: null,
       allergens: ['Soy'],
     },
     {
       name: 'Night Moves',
-      price: '$12',
       description: 'A negroni that got soft with old age. Pineapple Rum, St. Germain Elderflower, Cynar Aperitif and Orange Bitters.',
       image: null,
       allergens: [],
     },
     {
       name: 'Nightmare on Coffee Street',
-      price: '$12',
       description: 'Bold coffee heart; silky creamy body. Barbados Rum, Irish Cream, Coffee, Xocolatl Mole Bitters.',
       image: null,
       allergens: ['Dairy'],
     },
     {
       name: 'Neighborhood Legend',
-      price: '$12',
       description: 'Well balanced. Smokey and tropical. Tangy lemon. Ilegal Mezcal, Apricot Liqueur, Aperol, Lemon and Sugar.',
       image: null,
       allergens: [],
     },
     {
       name: 'Legends Live Forever',
-      price: '$14',
       description: 'A classic old fashioned. Elijah Craig — City Tavern 20 Year Anniversary Private Barrel, Demerara Sugar, Angostura Bitters, Orange Peel, Bordeaux Cherry.',
       image: null,
       allergens: [],
@@ -377,42 +333,36 @@ export const menuData = {
   spikedSodas: [
     {
       name: 'Hello Sunshine',
-      price: '$10',
       description: 'Fanta Orange, Vanilla Bean Vodka.',
       image: null,
       allergens: [],
     },
     {
       name: 'Paloma',
-      price: '$10',
       description: 'Jarritos Grapefruit, Silver Tequila, Lime.',
       image: null,
       allergens: [],
     },
     {
       name: 'Cuba Libre',
-      price: '$10',
       description: 'Mexican Coca-Cola, Silver Rum, Lime.',
       image: null,
       allergens: [],
     },
     {
       name: 'Northern Lights',
-      price: '$10',
       description: 'Mexican Sprite, Raspberry Vodka.',
       image: null,
       allergens: [],
     },
     {
       name: 'Polar Pop',
-      price: '$10',
       description: 'Mexican Coca-Cola, Vanilla Bean Vodka.',
       image: null,
       allergens: [],
     },
     {
       name: 'My Rye or Die',
-      price: '$10',
       description: 'Cream Soda, Rye Whiskey, Lemon.',
       image: null,
       allergens: [],
@@ -421,54 +371,54 @@ export const menuData = {
 
   // ─── CANNED BEER ────────────────────────────────────────────────────────────
   cannedBeer: [
-    { name: 'Pabst Blue Ribbon',              price: '$3',   description: '', image: null, allergens: ['Gluten'] },
-    { name: 'Miller Lite',                    price: '$5',   description: '', image: null, allergens: ['Gluten'] },
-    { name: 'Miller High Life',               price: '$5',   description: '', image: null, allergens: ['Gluten'] },
-    { name: 'Bud Light',                      price: '$5',   description: '', image: null, allergens: ['Gluten'] },
-    { name: 'Budweiser',                      price: '$5',   description: '', image: null, allergens: ['Gluten'] },
-    { name: 'Coors Light',                    price: '$5',   description: '', image: null, allergens: ['Gluten'] },
-    { name: 'Coors Banquet',                  price: '$5',   description: '', image: null, allergens: ['Gluten'] },
-    { name: 'Mich Ultra',                     price: '$5',   description: '', image: null, allergens: ['Gluten'] },
-    { name: 'Yuengling',                      price: '$5',   description: '', image: null, allergens: ['Gluten'] },
-    { name: 'Heineken',                       price: '$7',   description: '', image: null, allergens: ['Gluten'] },
-    { name: 'Stella Artois',                  price: '$7',   description: '', image: null, allergens: ['Gluten'] },
-    { name: 'Narragansett',                   price: '$7',   description: '', image: null, allergens: ['Gluten'] },
-    { name: 'Guinness',                       price: '$7',   description: '', image: null, allergens: ['Gluten'] },
-    { name: 'Modelo Especial',                price: '$6',   description: '', image: null, allergens: ['Gluten'] },
-    { name: 'Pacifico',                       price: '$6',   description: '', image: null, allergens: ['Gluten'] },
-    { name: 'Tecate',                         price: '$4',   description: '', image: null, allergens: ['Gluten'] },
-    { name: 'Stone Buenaveza',                price: '$7',   description: '', image: null, allergens: ['Gluten'] },
-    { name: 'Mango Cart',                     price: '$7',   description: '', image: null, allergens: ['Gluten'] },
-    { name: 'Allagash White',                 price: '$7',   description: '', image: null, allergens: ['Gluten'] },
-    { name: 'Elysian Space Dust',             price: '$8',   description: '', image: null, allergens: ['Gluten'] },
-    { name: 'Voodoo Ranger',                  price: '$8',   description: '', image: null, allergens: ['Gluten'] },
-    { name: 'Voodoo Juicy Haze',              price: '$8',   description: '', image: null, allergens: ['Gluten'] },
-    { name: 'Creature Comfort Tropicalia',    price: '$6',   description: '', image: null, allergens: ['Gluten'] },
-    { name: 'Sam Adams Hazy IPA',             price: '$5',   description: 'Non-Alcoholic', image: null, allergens: ['Gluten'] },
-    { name: 'Westbrook Seasonal Gose',        price: '$7',   description: '', image: null, allergens: ['Gluten'] },
-    { name: 'Wicked Weed Perni-Haze',         price: '$7',   description: '', image: null, allergens: ['Gluten'] },
-    { name: 'Wicked Weed Seasonal Burst',     price: '$7',   description: 'Ask your bartender — rotates seasonally.', image: null, allergens: ['Gluten'] },
-    { name: 'Victory Golden Monkey',          price: '$10',  description: '', image: null, allergens: ['Gluten'] },
-    { name: 'Victory Sour Monkey',            price: '$10',  description: '', image: null, allergens: ['Gluten'] },
-    { name: "Doc's Cider Apple",              price: '$6',   description: '', image: null, allergens: [] },
-    { name: 'Blood Orange Cider',             price: '$7',   description: '', image: null, allergens: [] },
-    { name: 'Black Berry Cider',              price: '$7',   description: '', image: null, allergens: [] },
-    { name: 'White Claw',                     price: '$7',   description: 'Various flavors', image: null, allergens: [] },
-    { name: 'High Noon',                      price: '$9',   description: 'Variety of flavors', image: null, allergens: [] },
-    { name: 'Long Drink',                     price: '$8',   description: 'Regular or Diet', image: null, allergens: [] },
-    { name: 'Long Drink Strong',              price: '$10',  description: '', image: null, allergens: [] },
-    { name: 'Surfside Vodka Lemonade',        price: '$8',   description: '', image: null, allergens: [] },
-    { name: 'Rotating Beer Selections',       price: 'MRKT', description: 'Ask your bartender about our rotating selection.', image: null, allergens: ['Gluten'] },
+    { name: 'Pabst Blue Ribbon', description: '', image: null, allergens: ['Gluten'] },
+    { name: 'Miller Lite', description: '', image: null, allergens: ['Gluten'] },
+    { name: 'Miller High Life', description: '', image: null, allergens: ['Gluten'] },
+    { name: 'Bud Light', description: '', image: null, allergens: ['Gluten'] },
+    { name: 'Budweiser', description: '', image: null, allergens: ['Gluten'] },
+    { name: 'Coors Light', description: '', image: null, allergens: ['Gluten'] },
+    { name: 'Coors Banquet', description: '', image: null, allergens: ['Gluten'] },
+    { name: 'Mich Ultra', description: '', image: null, allergens: ['Gluten'] },
+    { name: 'Yuengling', description: '', image: null, allergens: ['Gluten'] },
+    { name: 'Heineken', description: '', image: null, allergens: ['Gluten'] },
+    { name: 'Stella Artois', description: '', image: null, allergens: ['Gluten'] },
+    { name: 'Narragansett', description: '', image: null, allergens: ['Gluten'] },
+    { name: 'Guinness', description: '', image: null, allergens: ['Gluten'] },
+    { name: 'Modelo Especial', description: '', image: null, allergens: ['Gluten'] },
+    { name: 'Pacifico', description: '', image: null, allergens: ['Gluten'] },
+    { name: 'Tecate', description: '', image: null, allergens: ['Gluten'] },
+    { name: 'Stone Buenaveza', description: '', image: null, allergens: ['Gluten'] },
+    { name: 'Mango Cart', description: '', image: null, allergens: ['Gluten'] },
+    { name: 'Allagash White', description: '', image: null, allergens: ['Gluten'] },
+    { name: 'Elysian Space Dust', description: '', image: null, allergens: ['Gluten'] },
+    { name: 'Voodoo Ranger', description: '', image: null, allergens: ['Gluten'] },
+    { name: 'Voodoo Juicy Haze', description: '', image: null, allergens: ['Gluten'] },
+    { name: 'Creature Comfort Tropicalia', description: '', image: null, allergens: ['Gluten'] },
+    { name: 'Sam Adams Hazy IPA', description: 'Non-Alcoholic', image: null, allergens: ['Gluten'] },
+    { name: 'Westbrook Seasonal Gose', description: '', image: null, allergens: ['Gluten'] },
+    { name: 'Wicked Weed Perni-Haze', description: '', image: null, allergens: ['Gluten'] },
+    { name: 'Wicked Weed Seasonal Burst', description: 'Ask your bartender — rotates seasonally.', image: null, allergens: ['Gluten'] },
+    { name: 'Victory Golden Monkey', description: '', image: null, allergens: ['Gluten'] },
+    { name: 'Victory Sour Monkey', description: '', image: null, allergens: ['Gluten'] },
+    { name: "Doc's Cider Apple", description: '', image: null, allergens: [] },
+    { name: 'Blood Orange Cider', description: '', image: null, allergens: [] },
+    { name: 'Black Berry Cider', description: '', image: null, allergens: [] },
+    { name: 'White Claw', description: 'Various flavors', image: null, allergens: [] },
+    { name: 'High Noon', description: 'Variety of flavors', image: null, allergens: [] },
+    { name: 'Long Drink', description: 'Regular or Diet', image: null, allergens: [] },
+    { name: 'Long Drink Strong', description: '', image: null, allergens: [] },
+    { name: 'Surfside Vodka Lemonade', description: '', image: null, allergens: [] },
+    { name: 'Rotating Beer Selections', description: 'Ask your bartender about our rotating selection.', image: null, allergens: ['Gluten'] },
   ],
 
   // ─── WINE ───────────────────────────────────────────────────────────────────
   wine: [
-    { name: 'Gulp Hablo Red',         price: '$7',   description: 'La Mancha, Spain · Garnacha · Juicy red berries, soft tannins, easy-drinking finish.', image: null, allergens: [] },
-    { name: 'Gulp Hablo White',       price: '$7',   description: 'La Mancha, Spain · Verdejo · Bright citrus, crisp green apple, refreshing finish.', image: null, allergens: [] },
-    { name: 'Rabble Rosé',            price: '$7',   description: 'Paso Robles, California · Fresh strawberry, juicy watermelon, kiss of citrus. Bottle $25.', image: null, allergens: [] },
-    { name: 'Intercept Chardonnay',   price: '$12',  description: 'Monterey, California · Ripe orchard fruit, balanced oak, and a lush finish. Bottle $45.', image: null, allergens: [] },
-    { name: 'Intercept Pinot Noir',   price: '$12',  description: 'Monterey, California · Ripe strawberry, warm spice, and delicate oak. Bottle $45.', image: null, allergens: [] },
-    { name: 'Intercept Cabernet',     price: '$12',  description: 'Paso Robles, California · Bold dark fruit, rich berry jam, and velvety tannins. Bottle $45.', image: null, allergens: [] },
+    { name: 'Gulp Hablo Red', description: 'La Mancha, Spain · Garnacha · Juicy red berries, soft tannins, easy-drinking finish.', image: null, allergens: [] },
+    { name: 'Gulp Hablo White', description: 'La Mancha, Spain · Verdejo · Bright citrus, crisp green apple, refreshing finish.', image: null, allergens: [] },
+    { name: 'Rabble Rosé', description: 'Paso Robles, California · Fresh strawberry, juicy watermelon, kiss of citrus. Bottle $25.', image: null, allergens: [] },
+    { name: 'Intercept Chardonnay', description: 'Monterey, California · Ripe orchard fruit, balanced oak, and a lush finish. Bottle $45.', image: null, allergens: [] },
+    { name: 'Intercept Pinot Noir', description: 'Monterey, California · Ripe strawberry, warm spice, and delicate oak. Bottle $45.', image: null, allergens: [] },
+    { name: 'Intercept Cabernet', description: 'Paso Robles, California · Bold dark fruit, rich berry jam, and velvety tannins. Bottle $45.', image: null, allergens: [] },
   ],
 
   // ─── LATE NIGHT ─────────────────────────────────────────────────────────────
@@ -476,14 +426,12 @@ export const menuData = {
   lateNight: [
     {
       name: 'Philly Cheese Fries',
-      price: '$14.95',
       description: 'Crispy Golden Fries, Shaved US Beef, Signature Cheese Sauce, Sautéed Peppers/Onions.',
       image: null,
       allergens: ['Dairy'],
     },
     {
       name: 'Bacon Cheese Fries',
-      price: '$13.95',
       description: 'Crispy Golden Fries, Signature Cheese Sauce, Crumbled Crispy Bacon.',
       imageSource: 'professional',
       image: '/images/food/food-bacon-cheese-fries.jpg',
@@ -491,14 +439,12 @@ export const menuData = {
     },
     {
       name: 'Pimento Cheese',
-      price: '$12.95',
       description: 'House-made Jalapeño Pimento Cheese with Crispy Bacon served with Toasted Pita Chips.',
       image: null,
       allergens: ['Gluten', 'Dairy'],
     },
     {
       name: 'Shrimp Ceviche',
-      price: '$13.95',
       description: 'Shrimp, Lime, Jalapeño, Avocado served with Toasted Pita Chips.',
       imageSource: 'professional',
       image: '/images/food/food-shrimp-ceviche.jpg',
@@ -506,21 +452,18 @@ export const menuData = {
     },
     {
       name: 'Hummus Be Dreaming',
-      price: '$10.95',
       description: 'Roasted Red Pepper and Garlic Hummus served with Toasted Pita Chips.',
       image: null,
       allergens: ['Gluten', 'Sesame'],
     },
     {
       name: 'Plate of Fries',
-      price: '$9.95',
       description: 'Served with your choice of sauce: Ketchup, Ranch, Mustard, BBQ, Korean BBQ.',
       image: null,
       allergens: [],
     },
     {
       name: 'The JBC',
-      price: '$10.95',
       description: "Smash Beef Patty, American Cheese, Duke's Mayo, Lettuce, Tomato.",
       imageSource: 'professional',
       image: '/images/food/food-the-jbc.jpg',
@@ -528,14 +471,12 @@ export const menuData = {
     },
     {
       name: 'Cheez Loufeez',
-      price: '$10.95',
       description: 'Society Three Cheese Blend, Grilled Focaccia, served with a side of House-Made Hot Honey. Add Crispy Bacon +$3.00.',
       image: null,
       allergens: ['Gluten', 'Dairy'],
     },
     {
       name: 'Clifford The Big Red Hot Dog',
-      price: '$7.95',
       description: 'Jumbo All Beef House-Made Hot Dog, Bacon, Fuego Takis, Signature Cheese Sauce.',
       imageSource: 'professional',
       image: '/images/food/food-clifford-hot-dog.jpg',
@@ -543,14 +484,12 @@ export const menuData = {
     },
     {
       name: 'Philly Cheese Steak',
-      price: '$14.95',
       description: 'Shaved US Beef, Signature Cheese Sauce, Sautéed Peppers/Onions, Toasted Roma Roll.',
       image: null,
       allergens: ['Gluten', 'Dairy'],
     },
     {
       name: 'The Wrigleyville',
-      price: '$15.45',
       description: 'Seasoned Slow Braised Beef, Authentic Vienna Beef Co. Hot Italian Giardiniera and Au Jus.',
       imageSource: 'professional',
       image: '/images/food/food-philly-mob.jpg',
@@ -558,7 +497,6 @@ export const menuData = {
     },
     {
       name: 'Hot Ham \'N Chez',
-      price: '$11.45',
       description: "Seared Shaved Tavern Ham, Duke's Mayo, Signature Cheese Sauce.",
       imageSource: 'professional',
       image: '/images/food/food-hot-ham-n-chez.jpg',
